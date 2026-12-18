@@ -129,16 +129,18 @@ Project Audio → FFmpeg (Browser) → Three.js Visualizer → Canvas Rendering 
 
 | Category | Technologies |
 |---------|--------------|
-| Frontend | React, TypeScript, Vite, Tailwind CSS |
-| Backend | Python, FastAPI, Uvicorn |
-| Audio Processing | Librosa, Pretty MIDI, PyFluidSynth, Soundfile, Basic Pitch |
+| Frontend | React 19, TypeScript, Vite, React Router |
+| Styling & UI | Tailwind CSS, Radix UI, Framer Motion, Lucide Icons, Embla Carousel |
+| Backend | Python, FastAPI, Uvicorn, WebSockets |
+| Audio Processing | Librosa, Pretty MIDI, PyFluidSynth, FluidSynth (General MIDI SoundFont), Soundfile, NumPy, SciPy |
+| AI/ML | Spotify Basic Pitch (ONNX Runtime), Google Gemini API (gemini-2.5-flash) |
 | Speech Recognition | Web Speech API |
-| AI/ML | Spotify Basic Pitch, Gemini API, Google Generative AI |
 | 3D Graphics | Three.js |
 | Video/Audio Export | FFmpeg.wasm, MediaRecorder API |
-| Storage | Browser localStorage |
-| Authentication | Local browser auth |
 | Audio APIs | Web Audio API, MediaRecorder API |
+| Authentication | Supabase Auth |
+| Database | Supabase (PostgreSQL with row-level security) |
+| Deployment | Vercel (frontend + serverless chat API), Docker, Render / Google Cloud Run (backend) |
 
 ---
 
