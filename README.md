@@ -127,6 +127,8 @@ Project Audio → FFmpeg (Browser) → Three.js Visualizer → Canvas Rendering 
 
 ## Tech Stack
 
+![Sinatra Technology Stack](docs/tech-stack.png)
+
 | Category | Technologies |
 |---------|--------------|
 | Frontend | React 19, TypeScript, Vite, React Router |
