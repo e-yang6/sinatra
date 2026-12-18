@@ -142,18 +142,6 @@ Project Audio → FFmpeg (Browser) → Three.js Visualizer → Canvas Rendering 
 | Database | Supabase (PostgreSQL with row-level security) |
 | Deployment | Vercel (frontend + serverless chat API), Docker, Render / Google Cloud Run (backend) |
 
----------|--------------|
-| Frontend | React, TypeScript, Vite, Tailwind CSS |
-| Backend | Python, FastAPI, Uvicorn |
-| Audio Processing | Librosa, Pretty MIDI, PyFluidSynth, Soundfile, Basic Pitch |
-| Speech Recognition | Web Speech API |
-| AI/ML | Spotify Basic Pitch, Gemini API, Google Generative AI |
-| 3D Graphics | Three.js |
-| Video/Audio Export | FFmpeg.wasm, MediaRecorder API |
-| Storage | Browser localStorage |
-| Authentication | Local browser auth |
-| Audio APIs | Web Audio API, MediaRecorder API |
-
 ---
 
 ## How It Works
